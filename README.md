@@ -1,18 +1,18 @@
 # Unreal Engine Lab
 
-Laboratório de aprendizado em desenvolvimento de jogos na Unreal Engine 5.
+A learning lab for game development in Unreal Engine 5.
 
-## Plano de estudos
+## Learning roadmap
 
-- [ ] Interface do editor, projetos e níveis.
-- [ ] Blueprints e comunicação entre atores.
-- [ ] Movimentação, câmera e colisão.
-- [ ] Introdução ao C++ para Unreal.
-- [ ] Animação, áudio e interfaces.
-- [ ] Perfil de desempenho e otimização.
+- [ ] Editor interface, projects and levels.
+- [ ] Blueprints and actor communication.
+- [ ] Movement, cameras and collision.
+- [ ] Introduction to C++ for Unreal Engine.
+- [ ] Animation, audio and user interfaces.
+- [ ] Performance profiling and optimization.
 
-## Relação com KAGE
+## Connection to SHINZAKU
 
-O objetivo é estudar tecnologias e prototipar mecânicas em ambientes de teste antes de integrá-las ao projeto principal.
+The goal is to explore technologies and prototype mechanics in test environments before integrating them into [SHINZAKU](https://github.com/DravenHart/Shinzaku), the main game project by MC Studios.
 
-**Status:** planejamento inicial. Este repositório ainda não contém arquivos de projetos Unreal ou builds jogáveis.
+**Status:** early planning. This repository does not yet contain Unreal project files or playable builds.
